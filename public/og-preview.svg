@@ -1,0 +1,18 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" fill="#03040A"/>
+  <circle cx="940" cy="130" r="240" fill="#22D3EE" fill-opacity="0.16"/>
+  <circle cx="260" cy="520" r="260" fill="#7C3AED" fill-opacity="0.2"/>
+  <rect x="88" y="82" width="1024" height="466" rx="36" fill="#0B1024" fill-opacity="0.72" stroke="url(#paint0_linear)" stroke-width="2"/>
+  <text x="140" y="254" fill="white" font-family="Arial, Helvetica, sans-serif" font-size="72" font-weight="800">Anshul Singhvi</text>
+  <text x="144" y="326" fill="#A5F3FC" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700">Software Developer Portfolio</text>
+  <text x="144" y="390" fill="#CBD5E1" font-family="Arial, Helvetica, sans-serif" font-size="28">React • Java • Python • Tailwind CSS</text>
+  <rect x="144" y="438" width="122" height="48" rx="24" fill="#22D3EE" fill-opacity="0.16" stroke="#22D3EE" stroke-opacity="0.45"/>
+  <text x="178" y="471" fill="white" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700">AS</text>
+  <defs>
+    <linearGradient id="paint0_linear" x1="88" y1="82" x2="1112" y2="548" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#22D3EE"/>
+      <stop offset="0.55" stop-color="#7C3AED"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.35"/>
+    </linearGradient>
+  </defs>
+</svg>
